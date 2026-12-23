@@ -1,0 +1,12 @@
+# 四条默认业务用例仍只需 requirements.txt。
+-r requirements.txt
+
+# Excel、YAML 和 JSONPath
+openpyxl==3.1.5
+PyYAML==6.0.5
+jsonpath-ng==1.18.0
+
+# 只有主动连接外部服务或读取 .env 文件时才需要下面的库。
+PyMySQL==1.2.4
+redis==8.2.1
+python-dotenv==1.2.4

@@ -221,3 +221,35 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 本地测试环境与凭据
+.allowed_base_url
+.env.*
+*.env
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+secrets/
+
+# Allure 报告、运行日志与本地工具
+projects/*/report/
+allure-results/
+allure-report/
+logs/
+*.log.*
+node_modules/
+
+# 编辑器与操作系统文件
+.idea/
+.vscode/
+*.iml
+.DS_Store
+._*
+__MACOSX/
+Thumbs.db
+
+# 只发布空白配置模板
+!/.env.example

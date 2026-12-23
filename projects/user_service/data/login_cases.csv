@@ -1,0 +1,6 @@
+name,account_mode,password_mode,http_status,business_code
+正常登录,valid,valid,200,0
+账号首尾有空格,padded,valid,200,0
+账号为空,empty,valid,400,400
+密码为空,valid,empty,400,400
+密码错误,valid,wrong,401,1002
